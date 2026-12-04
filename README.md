@@ -1,41 +1,34 @@
-# HTML Hello
+# Jaheim Artist Page
 
-The most basic boilerplate for any 4Geeks Academy student, start your very first website from scratch.
+A responsive artist landing page for Jaheim, built with semantic HTML, CSS, and
+vanilla JavaScript.
 
-> There is a video tutorial on [how to use this template to create your very first website here](https://youtu.be/dfbDCMu_p-0).
+## Run locally
 
-## What to do next?
-
-Create an `index.html` file with the [basic HTML structure](http://4geeks.com/lesson/what-is-html-learn-html#page-structure) and see it live by running a web-server using the following command:
+Install Flask if needed, then start the included server:
 
 ```bash
-$ pip3 install flask && python3 server.py
+pip3 install flask
+python3 server.py
 ```
 
-- You can create as many HTML files as you want.
-- You can also create CSS files and import them into your website using a `<link>` tag placed between the `<head></head>` tags, like this:
+Open [http://localhost:3000](http://localhost:3000).
 
-```html
-<head>
-  ...
-  <link rel="stylesheet" type="text/css" href="styles.css">
-  ...
-</head>
-```
+## PageSpeed Insights snapshot
 
-- If you want to use Tailwind CSS, add it optionally via the official Tailwind CSS v4 CDN inside the same `<head>`:
+The following is a snapshot of the [PageSpeed Insights desktop report](https://pagespeed.web.dev/analysis/https-github-com-login/7pzx8msuqacdpozwg8tjkf?form_factor=desktop), reported on **December 4, 2026**:
 
-```html
-<head>
-  ...
-  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-  <link rel="stylesheet" type="text/css" href="styles.css">
-  ...
-</head>
-```
+[![Screenshot of the PageSpeed Insights desktop report showing Core Web Vitals and Lighthouse scores](./screenshots/pagespeed-desktop.png)](https://pagespeed.web.dev/analysis/https-github-com-login/7pzx8msuqacdpozwg8tjkf?form_factor=desktop)
 
-### Contributors
+| Metric | Result |
+| --- | ---: |
+| Core Web Vitals assessment | Passed |
+| Largest Contentful Paint (LCP) | 1.3 s |
+| Interaction to Next Paint (INP) | 42 ms |
+| Cumulative Layout Shift (CLS) | 0 |
+| First Contentful Paint (FCP) | 1.2 s |
+| Time to First Byte (TTFB) | 0.8 s |
 
-This template was built as part of the [Full Stack Developer course](https://4geeksacademy.com/us/coding-bootcamps/part-time-full-stack-developer) at [4Geeks Academy Coding Bootcamp](https://4geeksacademy.com/us/coding-bootcamp) by [Alejandro Sanchez](https://twitter.com/alesanchezr) and [many other contributors](https://github.com/4GeeksAcademy/html-hello/graphs/contributors).
-
-You can find other templates and resources like this at the [school's GitHub page](https://github.com/4geeksacademy/).
+**Note:** This report is for `github.com/login`, the URL evaluated by the
+provided report—not for this artist page. PageSpeed results can change over
+time; use the linked report for the latest available data.
